@@ -5,8 +5,8 @@ Opdrachtgever: Matthias & Joop
 Versie: 1  
 
 ## Contactgegevens
-Joop joop@monwest.nl
-Matthias, matthias@monwest.nl
+- Joop Akerboom, joop@monwest.nl, 0618555467
+- Matthias, matthias@monwest.nl
 
 ## Achtergrondinformatie
 Rond de wereld daalt het leesplezier onder jongeren. Nu is het probleem niet dat jongeren niet lezen, maar anders. Jongeren lezen veel korte tekstjes, denk hierbij aan Twitter berichten van 140 karakters, Instagram captions, of songteksten. Wat niet geactiveerd wordt tijdens het lezen van korte teksten is het soort concentratie wat van je brein wordt gevraagd bij het lezen van lange teksten, oftewel diep lezen. Met als gevolg dat jongeren in inzichten en woordenschat een achterstand krijgen.
