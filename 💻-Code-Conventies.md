@@ -9,7 +9,10 @@
 - Semantische HTML schrijven
 
 ## 🦋 CSS
-- Gebruik zo min mogelijk classes, aangezien Nuxtjs scoped CSS heeft.
+- Gebruik zo min mogelijk classes, aangezien Svelte scoped CSS heeft.
 - Geen @imports gebruiken.
 - Limit Shorthand notation
 - Kort maar concrete comments schrijven
+
+## 💣 JS
+- Het gebruik maken van Hoisting
