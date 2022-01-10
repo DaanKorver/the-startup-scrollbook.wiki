@@ -1,5 +1,5 @@
 Team: Daan Korver, Justin Lung  
-Datum: 10 januaru 2022  
+Datum: 10 januari 2022  
 Project: Scrollbook  
 Opdrachtgever: Matthias & Joop
 Versie: 1  
@@ -12,7 +12,7 @@ Matthias, matthias@monwest.nl
 Rond de wereld daalt het leesplezier onder jongeren. Nu is het probleem niet dat jongeren niet lezen, maar anders. Jongeren lezen veel korte tekstjes, denk hierbij aan Twitter berichten van 140 karakters, Instagram captions, of songteksten. Wat niet geactiveerd wordt tijdens het lezen van korte teksten is het soort concentratie wat van je brein wordt gevraagd bij het lezen van lange teksten, oftewel diep lezen. Met als gevolg dat jongeren in inzichten en woordenschat een achterstand krijgen.
 
 ## Opdrachtomschrijving
-Scrollbook is een concept dat is ontwikkeld om jongeren te enthousiasmeren om te lezen ter ontspanning en diep lezen te bevorderen. Wij als team moeten de book-trailer gaan realiseren. 
+Scrollbook is een concept dat is ontwikkeld om jongeren te enthousiasmeren om te lezen ter ontspanning en diep lezen te bevorderen. Wij als team moeten de book-trailer gaan realiseren. Wij moeten als team de book-trailer ontwikkelen voor het boek "The Lord of the Rings" geschreven door J.R.R. Tolkien. Hierbij zijn scroll-animaties erg belangrijk voor dit project. 
 
 ## Aanleiding
 Joop en Matthias willen graag jongeren aansmeren om meer te diep lezen en te enthousiasmeren, zodat de jeugd geen achterstand krijgt van hun woordenschat. Ze willen ook graag dat de jongeren ter ontspanning gaan lezen.
@@ -21,15 +21,18 @@ Joop en Matthias willen graag jongeren aansmeren om meer te diep lezen en te ent
 Het doel van dit project is, om jongeren te enthousiasmeren om meer te diep lezen.
 
 De doelgroep: 
-Jongeren
+Jongeren tussen de 16 en 20 jaar die niet van lezen houden en andere activiteiten leuker vinden. Hechten meer waarde aan video games of social media.
 
 ## Oplevering
 Op 27 Januari wordt er een book-trailer ontwikkelt voor de scrollbook website.
 
 ## Randvoorwaarden
+- Applicatie wordt voor tablet users ontwikkelt
+- Styleguide is aanwezig
+- Vrij voor frameworks of andere tooling te gebruiken.
 
 ## Gebruikers van het eindresultaat
-- Jongeren
+- Jongeren die nog niet van lezen houden.
 
 ## Relatie met andere projecten
 Er zijn geen andere relaties met andere projecten.
