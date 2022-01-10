@@ -20,7 +20,7 @@ Joop en Matthias willen graag jongeren aanmoedigen om meer te diep lezen en te e
 ## Doelstelling
 Het doel van dit project is, om jongeren te enthousiasmeren om meer te diep lezen. Hierbij moet er een soort trailer komen, net als wat je bij een film ziet, maar dan voor boeken.
 
-**De doelgroep: **
+**De doelgroep:**
 Jongeren tussen de 16 en 20 jaar die niet van lezen houden en andere activiteiten leuker vinden. Hechten meer waarde aan video games of social media.
 
 ## Oplevering
