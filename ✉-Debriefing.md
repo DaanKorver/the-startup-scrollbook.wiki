@@ -1,7 +1,7 @@
 Team: Daan Korver, Justin Lung  
 Datum: 10 januari 2022  
 Project: Scrollbook  
-Opdrachtgever: Monwest 
+Opdrachtgever: Monwest  
 Versie: 2
 
 ## Contactgegevens
