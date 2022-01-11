@@ -9,6 +9,7 @@ Voordat we zijn begonnen met bouwen hebben wij eerst een living styleguide gemaa
 <img width=800 src="https://github.com/DaanKorver/the-startup-scrollbook/blob/main/docs/the-shining-styleguide.png?raw=true" alt="Styleguide The Shining"/>
 
 ## 🪄 Prototype
+Het prototype is al door de opdrachtgever ontwikkelt. In dit prototype is er te zien dat het belangrijk is dat het verhaal op scroll wordt verteld. De storytelling is hierbij de prioriteit. Wij zijn vrij om het prototype aan te passen en het ons eigen te maken. Wij waren erg enthousiast om dit te zien en willen graag zo snel mogelijk met het project starten.
 
 ## 🎮 Wireflows
-
+Verder hebben wij wat wireflows getekend met behulp van pen & papier voor de website. Hierbij is er ook de flow van navigatie te zien en in groffe lijnen getekend hoe de animaties eruit gaat zien. 
