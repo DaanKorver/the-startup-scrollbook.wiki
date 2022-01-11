@@ -8,7 +8,7 @@ Voordat we zijn begonnen met bouwen hebben wij eerst een styleguide gemaakt voor
 
 <img width=800 src="https://github.com/DaanKorver/the-startup-scrollbook/blob/main/docs/the-shining-styleguide.png?raw=true" alt="Styleguide The Shining"/>
 
-## Prototype
+## 🪄 Prototype
 
-## Wireflows
+## 🎮 Wireflows
 
