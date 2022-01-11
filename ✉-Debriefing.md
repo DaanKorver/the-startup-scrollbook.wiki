@@ -1,7 +1,7 @@
 Team: Daan Korver, Justin Lung  
 Datum: 10 januari 2022  
 Project: Scrollbook  
-Opdrachtgever: Matthias & Joop  
+Opdrachtgever: Monwest
 Versie: 2
 
 ## Contactgegevens
@@ -15,7 +15,7 @@ Rond de wereld daalt het leesplezier onder jongeren. Dat jongeren niet lezen, is
 Scrollbook is een concept dat is ontwikkeld om jongeren te enthousiasmeren om te lezen ter ontspanning en diep lezen te bevorderen. Wij als team moeten de book-trailer gaan realiseren. Wij moeten als team de book-trailer ontwikkelen voor het boek "The Lord of the Rings" geschreven door J.R.R. Tolkien. Hierbij zijn scroll-animaties erg belangrijk voor dit project. Hierbij is het ook belangrijk dat er geëxperimenteerd moet worden met vormen van digitaal lezen, interactie en animatie. Het gaat er om dat de trailer ervaring gericht is en de tekst 'elevate' naar een hoger level. Zie het als digitaal storytelling door te scrollen door een verhaal.
 
 ## Aanleiding
-Joop en Matthias willen graag jongeren aanmoedigen om meer te diep lezen en te enthousiasmeren, zodat de jeugd geen achterstand krijgt van hun woordenschat. Ze willen ook graag dat de jongeren ter ontspanning gaan lezen.
+Monwest wilt graag jongeren aanmoedigen om meer te diep lezen en te enthousiasmeren, zodat de jeugd geen achterstand krijgt van hun woordenschat. Ze willen ook graag dat de jongeren ter ontspanning gaan lezen.
 
 ## Doelstelling
 Het doel van dit project is, om jongeren te enthousiasmeren om meer te diep lezen. Hierbij moet er een soort trailer komen, net als wat je bij een film ziet, maar dan voor boeken. Ook is het doel om het leesplezier van jongeren te vergroten. Dit probeer je te bereiken door hen in een wereld te zuigen en na het lezen van de trailer zelf de fantasie en interactie er bij kunnen bedenken en het volledige boek gaan lezen.
