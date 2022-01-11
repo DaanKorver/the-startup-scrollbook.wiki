@@ -12,5 +12,3 @@ Voordat we zijn begonnen met bouwen hebben wij eerst een styleguide gemaakt voor
 
 ## Wireflows
 
-## Sitemap
-
