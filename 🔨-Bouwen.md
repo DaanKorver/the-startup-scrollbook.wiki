@@ -13,6 +13,30 @@ Svelte is een gratis en open-source front-end compiler gemaakt door Rich Harris 
 <img src="https://github.com/DaanKorver/the-startup-scrollbook/blob/main/docs/svelte-image.png?raw=true" alt="Svelte Image">
 
 ## 🍰 Taakverdeling
+### 🧙‍♂️ Daan's Taken
+**Build Issues**
+- [⚡️ Deploy Script #1](https://github.com/DaanKorver/the-startup-scrollbook/issues/1)
+- [📜 Scroll Animations #3](https://github.com/DaanKorver/the-startup-scrollbook/issues/3)
+- [👹 Balrog Smoke #4](https://github.com/DaanKorver/the-startup-scrollbook/issues/4)
+- [🚏 Routing #6](https://github.com/DaanKorver/the-startup-scrollbook/issues/6)
+- [🧙‍♂️ Main Layout #9](https://github.com/DaanKorver/the-startup-scrollbook/issues/9)
+- [🏡 Home Page #10](https://github.com/DaanKorver/the-startup-scrollbook/issues/10)
+
+**Documentation Issues**
+- [⼳ Wiki #7](https://github.com/DaanKorver/the-startup-scrollbook/issues/7)
+- [🤓 Readme #8](https://github.com/DaanKorver/the-startup-scrollbook/issues/8)
+
+### 🧝‍♂️ Justin's Taken 
+**Build Issues**
+- [⚡️ Deploy Script #1](https://github.com/DaanKorver/the-startup-scrollbook/issues/1)
+- [📄 Page Transitions #2](https://github.com/DaanKorver/the-startup-scrollbook/issues/2) 
+- [📜 Scroll Animations #3](https://github.com/DaanKorver/the-startup-scrollbook/issues/3)
+- [🎬 Starting Screen #5](https://github.com/DaanKorver/the-startup-scrollbook/issues/5)
+- [🧙‍♂️ Main Layout #9](https://github.com/DaanKorver/the-startup-scrollbook/issues/9)
+
+**Documentation Issues**
+- [⼳ Wiki #7](https://github.com/DaanKorver/the-startup-scrollbook/issues/7)
+- [🤓 Readme #8](https://github.com/DaanKorver/the-startup-scrollbook/issues/8)
 
 ## 👩‍💻 Code Conventions
 Binnen het team hebben wij een aantal code conventions gemaakt. Deze is te zien op de [💻 Code Conventions](https://github.com/DaanKorver/the-startup-scrollbook/wiki/%F0%9F%92%BB-Code-Conventies) pagina.
