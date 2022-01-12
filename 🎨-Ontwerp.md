@@ -15,3 +15,7 @@ Het prototype is al door de opdrachtgever ontwikkelt. In dit prototype is er te 
 
 ## 🎮 Wireflows
 Verder hebben wij wat wireflows getekend met behulp van pen & papier voor de website. Hierbij is er ook de flow van navigatie te zien en in groffe lijnen getekend hoe de animaties eruit gaat zien. 
+
+**Schetsen van Justin:**
+
+<img width=800 src="https://github.com/DaanKorver/the-startup-scrollbook/blob/main/docs/schetsen.png?raw=true" alt="Schetsen van Justin">
