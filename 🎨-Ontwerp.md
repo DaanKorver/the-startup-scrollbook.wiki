@@ -18,4 +18,4 @@ Verder hebben wij wat wireflows getekend met behulp van pen & papier voor de web
 
 **Schetsen van Justin:**
 
-<img width=800 src="https://github.com/DaanKorver/the-startup-scrollbook/blob/main/docs/schetsen.png?raw=true" alt="Schetsen van Justin">
+<img width=600 src="https://github.com/DaanKorver/the-startup-scrollbook/blob/main/docs/schetsen.png?raw=true" alt="Schetsen van Justin">
