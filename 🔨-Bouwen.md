@@ -13,7 +13,7 @@ Svelte is een gratis en open-source front-end compiler gemaakt door Rich Harris 
 <img src="https://github.com/DaanKorver/the-startup-scrollbook/blob/main/docs/svelte-image.png?raw=true" alt="Svelte Image">
 
 ## 🍰 Taakverdeling
-Verder hebben wij binnen het team een aantal taken verdeeld. De uitgebreide taakverdeling is ook te zien op ons [ Github Projects Board](https://github.com/DaanKorver/the-startup-scrollbook/projects/1)
+**Verder hebben wij binnen het team een aantal taken verdeeld. De uitgebreide taakverdeling is ook te zien op ons [ Github Projects Board](https://github.com/DaanKorver/the-startup-scrollbook/projects/1)**
 ### 🧙‍♂️ Daan's Taken
 **Build Issues**
 - [⚡️ Deploy Script #1](https://github.com/DaanKorver/the-startup-scrollbook/issues/1)
