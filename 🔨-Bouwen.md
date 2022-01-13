@@ -7,11 +7,9 @@ De styleguide, hebben wij tot leven gebracht met behulp van vanilla HTML, CSS & 
 - [😸 Repository](https://github.com/fdnd-styleguides/scrollbook)
 
 
-## 🍊 Svelte
+## 🍊 Nuxt
 
-Svelte is een gratis en open-source front-end compiler gemaakt door Rich Harris en onderhouden door de Svelte teamleden. Svelte applicaties bevatten geen framework-script.
-
-<img src="https://github.com/DaanKorver/the-startup-scrollbook/blob/main/docs/svelte-image.png?raw=true" alt="Svelte Image">
+Nuxtjs is een framework gebouwd op Vuejs. Nuxtjs boost de productivity van development, omdat er al heel veel features ingebouwd zitten. Denk hierbij aan routing, SEO optimalisatie en worden components automatisch geimporteert.
 
 ## 🍰 Taakverdeling
 **Verder hebben wij binnen het team een aantal taken verdeeld. De uitgebreide taakverdeling is ook te zien op ons [ Github Projects Board](https://github.com/DaanKorver/the-startup-scrollbook/projects/1)**
