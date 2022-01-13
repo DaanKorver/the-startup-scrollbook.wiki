@@ -58,7 +58,8 @@ function onLoad() {
 ]} on:loaded={onLoad} />
 ```
 
-
+## 🍀 Framework Switch
+Al gauw kwamen wij achter dat Svelte geen match was voor ons om er mee te werken. De reden hiervoor is, is omdat de routing niet goed voor elkaar kregen. Hierdoor zijn wij geswitcht terug naar de roots van Nuxtjs. Nuxtjs is een framework gebouwd op Vuejs. Nuxtjs boost de productivity van development, omdat er al heel veel features ingebouwd zitten. Denk hierbij aan routing, SEO optimalisatie en worden components automatisch geimporteert. 
 
 ## 👩‍💻 Code Conventions
 Binnen het team hebben wij een aantal code conventions gemaakt. Deze is te zien op de [💻 Code Conventions](https://github.com/DaanKorver/the-startup-scrollbook/wiki/%F0%9F%92%BB-Code-Conventies) pagina.
