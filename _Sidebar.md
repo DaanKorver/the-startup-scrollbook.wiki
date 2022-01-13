@@ -1,0 +1,14 @@
+## Wiki
+[🏠 Home](https://github.com/DaanKorver/the-startup-scrollbook/wiki)  
+[✉ Debriefing](https://github.com/DaanKorver/the-startup-scrollbook/wiki/%E2%9C%89-Debriefing)  
+[👀 Analyse](https://github.com/DaanKorver/the-startup-scrollbook/wiki/%F0%9F%91%80-Analyse)  
+[🎨 Ontwerp](https://github.com/DaanKorver/the-startup-scrollbook/wiki/%F0%9F%8E%A8-Ontwerp)  
+[🔨 Bouwen](https://github.com/DaanKorver/the-startup-scrollbook/wiki/%F0%9F%94%A8-Bouwen)  
+[💻 Code Conventions](https://github.com/DaanKorver/the-startup-scrollbook/wiki/%F0%9F%92%BB-Code-Conventies)  
+[✨ Testen]()  
+[🎁 Presentatie]()  
+
+## Other
+[💻 Code](https://github.com/DaanKorver/the-startup-scrollbook)  
+[🛑 Issues](https://github.com/DaanKorver/the-startup-scrollbook/issues)  
+[🚧 Github Projects](https://github.com/DaanKorver/the-startup-scrollbook/projects/1)  
