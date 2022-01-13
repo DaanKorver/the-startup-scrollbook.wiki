@@ -7,7 +7,7 @@ De styleguide, hebben wij tot leven gebracht met behulp van vanilla HTML, CSS & 
 - [😸 Repository](https://github.com/fdnd-styleguides/scrollbook)
 
 
-##-- 🍊 Svelte--
+## 🍊 Svelte
 
 Svelte is een gratis en open-source front-end compiler gemaakt door Rich Harris en onderhouden door de Svelte teamleden. Svelte applicaties bevatten geen framework-script.
 
