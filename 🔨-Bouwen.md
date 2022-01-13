@@ -17,11 +17,11 @@ Svelte is een gratis en open-source front-end compiler gemaakt door Rich Harris 
 ### 🧙‍♂️ Daan's Taken
 **Build Issues**
 - [⚡️ Deploy Script #1](https://github.com/DaanKorver/the-startup-scrollbook/issues/1)
+- [📄 Page Transitions #2](https://github.com/DaanKorver/the-startup-scrollbook/issues/2) 
 - [📜 Scroll Animations #3](https://github.com/DaanKorver/the-startup-scrollbook/issues/3)
 - [👹 Balrog Smoke #4](https://github.com/DaanKorver/the-startup-scrollbook/issues/4)
 - [🚏 Routing #6](https://github.com/DaanKorver/the-startup-scrollbook/issues/6)
 - [🧙‍♂️ Main Layout #9](https://github.com/DaanKorver/the-startup-scrollbook/issues/9)
-- [🏡 Home Page #10](https://github.com/DaanKorver/the-startup-scrollbook/issues/10)
 
 **Documentation Issues**
 - [⼳ Wiki #7](https://github.com/DaanKorver/the-startup-scrollbook/issues/7)
@@ -30,10 +30,10 @@ Svelte is een gratis en open-source front-end compiler gemaakt door Rich Harris 
 ### 🧝‍♂️ Justin's Taken 
 **Build Issues**
 - [⚡️ Deploy Script #1](https://github.com/DaanKorver/the-startup-scrollbook/issues/1)
-- [📄 Page Transitions #2](https://github.com/DaanKorver/the-startup-scrollbook/issues/2) 
 - [📜 Scroll Animations #3](https://github.com/DaanKorver/the-startup-scrollbook/issues/3)
 - [🎬 Starting Screen #5](https://github.com/DaanKorver/the-startup-scrollbook/issues/5)
 - [🧙‍♂️ Main Layout #9](https://github.com/DaanKorver/the-startup-scrollbook/issues/9)
+- [🏡 Home Page #10](https://github.com/DaanKorver/the-startup-scrollbook/issues/10)
 
 **Documentation Issues**
 - [⼳ Wiki #7](https://github.com/DaanKorver/the-startup-scrollbook/issues/7)
