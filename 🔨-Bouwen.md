@@ -9,6 +9,7 @@ De styleguide, hebben wij tot leven gebracht met behulp van vanilla HTML, CSS & 
 
 ## 🥝 Nuxtjs
 Nuxtjs is een framework gebouwd op Vuejs. Nuxtjs boost de productivity van development, omdat er al heel veel features ingebouwd zitten. Denk hierbij aan routing, SEO optimalisatie en worden components automatisch geimporteert. 
+![Nuxtjs - Splash Screen](https://raw.githubusercontent.com/DaanKorver/the-startup-scrollbook/main/docs/nuxtjs-splash-screen.png)
 
 ## 🍰 Taakverdeling
 **Verder hebben wij binnen het team een aantal taken verdeeld. De uitgebreide taakverdeling is ook te zien op ons [ Github Projects Board](https://github.com/DaanKorver/the-startup-scrollbook/projects/1)**
