@@ -39,5 +39,26 @@ Svelte is een gratis en open-source front-end compiler gemaakt door Rich Harris 
 - [⼳ Wiki #7](https://github.com/DaanKorver/the-startup-scrollbook/issues/7)
 - [🤓 Readme #8](https://github.com/DaanKorver/the-startup-scrollbook/issues/8)
 
+## 📚 LibLoader
+Voor dit project maken wij gebruik van wat externe libraries. Wij gebruiken GSAP, ScrollMagic en de GSAP plugin voor ScrollMagic. Hiervoor wouden wij eerst node dependecies gebruiken zodat we zelf niet de scripts in moesten laden. Helaas traden er wat complicaties op waardoor het niet werkten. Daarom hebben we besloten om een eigen loader te maken om de libraries in te laden. Hiervoor hebben we wat documentatie voor geschreven zodat we weten hoe we het component moeten gebruiken.
+
+```js
+<script>
+import LibLoader from "./lib/LibLoader.svelte"
+
+function onLoad() {
+//Alle code met ScrollMagic en GSAP komt hier.
+}
+</script>
+
+<LibLoader url={[
+ "https://cdnjs.cloudflare.com/ajax/libs/ScrollMagic/2.0.7/ScrollMagic.min.js",
+ "https://cdnjs.cloudflare.com/ajax/libs/gsap/3.9.1/gsap.min.js",
+  "https://cdnjs.cloudflare.com/ajax/libs/ScrollMagic/2.0.5/plugins/animation.gsap.js"
+]} on:loaded={onLoad} />
+```
+
+
+
 ## 👩‍💻 Code Conventions
 Binnen het team hebben wij een aantal code conventions gemaakt. Deze is te zien op de [💻 Code Conventions](https://github.com/DaanKorver/the-startup-scrollbook/wiki/%F0%9F%92%BB-Code-Conventies) pagina.
