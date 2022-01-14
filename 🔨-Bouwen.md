@@ -1,5 +1,8 @@
 **Aangezien wij alle assets hebben ontvangen van de opdrachtgever, was het al snel duidelijk dat wij meteen aan de slag konden gaan met de code. Wij hebben als team besloten om dit project met Svelte te bouwen. Dit omdat Svelte een snelle compiler is voor Javascript.**
 
+## 🥅 User Goal
+Tijdens het bouwen, hebben wij altijd één ding in ons achterhoofd. Wat is onze _user goal_? Wie is onze gebruiker? Onze user goal is, Als gebruiker wil ik overtuigd zijn om een boek te kopen van The Lord of The Rings na het lezen van de book-trailer, zodat ik mijn woordenschat kan uitbreiden waarbij onze gebruiker een lezer is die nog niet van lezen houdt tussen de 16 en 20.
+
 ## 🦯 Living Styleguide
 De styleguide, hebben wij tot leven gebracht met behulp van vanilla HTML, CSS & JS. Hierbij worden alle stylen, componenten, kleuren etc. weergegeven op de website.
 
