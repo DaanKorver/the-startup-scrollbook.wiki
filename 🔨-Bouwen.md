@@ -1,7 +1,7 @@
 **Aangezien wij alle assets hebben ontvangen van de opdrachtgever, was het al snel duidelijk dat wij meteen aan de slag konden gaan met de code. Wij hebben als team besloten om dit project met Svelte te bouwen. Dit omdat Svelte een snelle compiler is voor Javascript.**
 
 ## 🥅 User Goal
-Tijdens het bouwen, hebben wij altijd één ding in ons achterhoofd. Wat is onze **_user goal_**? Wie is onze gebruiker? Onze user goal is, Als gebruiker wil ik meer lezen met behulp van de interactieve scrollbooks van scrollbook zodat ik kennis kan opdoen en mijzelf kan ontwikkelen waarbij onze gebruiker een lezer is die nog niet van lezen houdt tussen de 16 en 20.
+Tijdens het bouwen, hebben wij altijd één ding in ons achterhoofd. Wat is onze **_user goal_**? Wie is onze gebruiker? Onze user goal is: Als gebruiker wil ik meer lezen met behulp van de interactieve scrollbooks van scrollbook zodat ik kennis kan opdoen en mijzelf kan ontwikkelen waarbij onze gebruiker een lezer is die nog niet van lezen houdt tussen de 16 en 20.
 
 ## 🦯 Living Styleguide
 De styleguide, hebben wij tot leven gebracht met behulp van vanilla HTML, CSS & JS. Hierbij worden alle stylen, componenten, kleuren etc. weergegeven op de website.
