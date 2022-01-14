@@ -36,6 +36,7 @@ Nuxtjs is een framework gebouwd op Vuejs. Nuxtjs boost de productivity van devel
 - [🎬 Starting Screen #5](https://github.com/DaanKorver/the-startup-scrollbook/issues/5)
 - [🧙‍♂️ Main Layout #9](https://github.com/DaanKorver/the-startup-scrollbook/issues/9)
 - [🏡 Home Page #10](https://github.com/DaanKorver/the-startup-scrollbook/issues/10)
+- [🔥 Fire Particles #15](https://github.com/DaanKorver/the-startup-scrollbook/issues/15)
 
 **Documentation Issues**
 - [⼳ Wiki #7](https://github.com/DaanKorver/the-startup-scrollbook/issues/7)
