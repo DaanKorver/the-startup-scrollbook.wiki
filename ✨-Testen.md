@@ -7,4 +7,4 @@ Tijdens de eerste week gingen Chaan Soekana en Jean Rojer de volgende user stori
 
 - Als gebruiker wil ik een animatie op scroll die bij het boek past zodat mijn leeservaring leuker is en ik meer ga lezen.
 
-We kwamen al snel achter dat de website niet laadde op de laptop/internet van Chaan. Dit komt omdat de website uit grote afbeeldingen bestaat. Dit hebben wij opgelost met behulp van [TinePNG](https://tinypng.com/). Ook was er een kleine bug bij het startscherm, waarbij de tekst eerst onder elkaar ging na het afspelen van de animatie en vervolgens pas naast elkaar. Dit hebben wij opgelost door **white-space: nowrap**.
+We kwamen al snel achter dat de website niet laadde op de laptop/internet van Chaan. Dit komt omdat de website uit grote afbeeldingen bestaat. Dit hebben wij opgelost met behulp van [TinyPNG](https://tinypng.com/). Ook was er een kleine bug bij het startscherm, waarbij de tekst eerst onder elkaar ging na het afspelen van de animatie en vervolgens pas naast elkaar. Dit hebben wij opgelost door **white-space: nowrap**.
