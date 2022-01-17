@@ -25,6 +25,11 @@ Nuxtjs is een framework gebouwd op Vuejs. Nuxtjs boost de productivity van devel
 - [🚏 Routing #6](https://github.com/DaanKorver/the-startup-scrollbook/issues/6)
 - [🧙‍♂️ Main Layout #9](https://github.com/DaanKorver/the-startup-scrollbook/issues/9)
 
+## 🔥 Libraries 
+We gebuiken een aantal libraries om de scrolling tot perfectie te maken. Hieronder worden een aantal libraries beschreven die wij voor dit project hebben gebruikt.
+
+- [📜 ScrollMagic](https://scrollmagic.io/)
+
 **Documentation Issues**
 - [⼳ Wiki #7](https://github.com/DaanKorver/the-startup-scrollbook/issues/7)
 - [🤓 Readme #8](https://github.com/DaanKorver/the-startup-scrollbook/issues/8)
