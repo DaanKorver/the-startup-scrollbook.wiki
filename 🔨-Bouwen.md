@@ -49,3 +49,12 @@ We gebuiken een aantal libraries om de scrolling tot perfectie te maken. Hierond
 
 ## 👩‍💻 Code Conventions
 Binnen het team hebben wij een aantal code conventions gemaakt. Deze is te zien op de [💻 Code Conventions](https://github.com/DaanKorver/the-startup-scrollbook/wiki/%F0%9F%92%BB-Code-Conventies) pagina.
+
+## ⚡ Performance
+Als entry animatie voor het boek van Lord of the Rings hadden we bedacht dat we konden inzoomen op de poort van de mines of moria. Helaas kwamen hierbij wat performance issues bij kijken.
+
+<img src="https://github.com/DaanKorver/the-startup-scrollbook/blob/main/docs/before-performance.gif" width=400/>
+
+Dit zag er laggy uit en was totaal niet smooth! Hierdoor ben ik gaan zoeken waaraan de issue lag. Ik dacht eerst dat het lag aan de library die we gebruikte (ScrollMagic), daarom besloot ik om het in vanilla JavaScript na te gaan maken. Toen het af was, bleek het dat het helemaal niet uitmaakte of we nou een library gebruikte of niet. Uiteindelijk kwam ik bij de css property ```will-change: transform;``` terecht. Deze property was onze held in nood. Hierdoor is de performance drastisch verbeterd. https://developer.mozilla.org/en-US/docs/Web/CSS/will-change
+
+<img src="https://github.com/DaanKorver/the-startup-scrollbook/blob/main/docs/after-performance.gif" width=400/>
