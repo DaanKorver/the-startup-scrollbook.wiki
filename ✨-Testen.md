@@ -18,7 +18,7 @@ Tijdens de tweede week gingen wij als team samen met de opdrachtgever kijken naa
 
 - Font te groot. denk aan de ipad en de ervaring.
 
-- Fireparticles zijn leuk, maar als je nadenkt over het feit dat het een book trailer is, is het nog sumieler?? Meer actie!!
+- Fireparticles zijn leuk, maar als je nadenkt over het feit dat het een book trailer is, is het nog sumier. Meer actie!!
 
 - Meer flow, is nu te gestappeld. (Plaatje, tekst, plaatje, tekst, etc.)
 
