@@ -6,7 +6,7 @@
 [🔨 Bouwen](https://github.com/DaanKorver/the-startup-scrollbook/wiki/%F0%9F%94%A8-Bouwen)  
 [💻 Code Conventions](https://github.com/DaanKorver/the-startup-scrollbook/wiki/%F0%9F%92%BB-Code-Conventies)  
 [✨ Testen](https://github.com/DaanKorver/the-startup-scrollbook/wiki/%E2%9C%A8-Testen)  
-[🎁 Presentatie]()  
+[🎁 Presentatie](https://github.com/DaanKorver/the-startup-scrollbook/wiki/%F0%9F%8E%81-Presentatie)  
 
 ## Other
 [💻 Code](https://github.com/DaanKorver/the-startup-scrollbook)  
