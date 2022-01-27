@@ -14,6 +14,11 @@ De styleguide, hebben wij tot leven gebracht met behulp van vanilla HTML, CSS & 
 Nuxtjs is een framework gebouwd op Vuejs. Nuxtjs boost de productivity van development, omdat er al heel veel features ingebouwd zitten. Denk hierbij aan routing, SEO optimalisatie en worden components automatisch geimporteert. 
 ![Nuxtjs - Splash Screen](https://raw.githubusercontent.com/DaanKorver/the-startup-scrollbook/main/docs/nuxtjs-splash-screen.png)
 
+## 🪄 Scrollmagic 
+We gebuiken een library om de scrolling tot perfectie te maken. Voor meer informatie over de library vindt je hieronder:
+
+- [📜 ScrollMagic](https://scrollmagic.io/)
+
 ## 🍰 Taakverdeling
 **Verder hebben wij binnen het team een aantal taken verdeeld. De uitgebreide taakverdeling is ook te zien op ons [ Github Projects Board](https://github.com/DaanKorver/the-startup-scrollbook/projects/1)**
 ### 🧙‍♂️ Daan's Taken
@@ -24,11 +29,6 @@ Nuxtjs is een framework gebouwd op Vuejs. Nuxtjs boost de productivity van devel
 - [👹 Balrog Smoke #4](https://github.com/DaanKorver/the-startup-scrollbook/issues/4)
 - [🚏 Routing #6](https://github.com/DaanKorver/the-startup-scrollbook/issues/6)
 - [🧙‍♂️ Main Layout #9](https://github.com/DaanKorver/the-startup-scrollbook/issues/9)
-
-## 🪄 Scrollmagic 
-We gebuiken een library om de scrolling tot perfectie te maken. Voor meer informatie over de library vindt je hieronder:
-
-- [📜 ScrollMagic](https://scrollmagic.io/)
 
 **Documentation Issues**
 - [⼳ Wiki #7](https://github.com/DaanKorver/the-startup-scrollbook/issues/7)
